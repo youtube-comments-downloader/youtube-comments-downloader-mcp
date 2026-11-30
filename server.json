@@ -3,7 +3,7 @@
   "name": "io.github.youtube-comments-downloader/youtube-comments-downloader-mcp",
   "title": "YouTube Comments Downloader",
   "description": "Export YouTube comments and transcripts, track downloads, and get JSON or CSV file URLs.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "websiteUrl": "https://youtubecommentsdownloader.com/tools/mcp",
   "repository": {
     "url": "https://github.com/youtube-comments-downloader/youtube-comments-downloader-mcp",

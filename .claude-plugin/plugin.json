@@ -1,7 +1,7 @@
 {
   "name": "youtube-comments-downloader-mcp",
   "displayName": "YouTube Comments Downloader",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Use YouTube Comments Downloader exports and research tools from an MCP-compatible AI client.",
   "author": {
     "name": "YouTube Comments Downloader",
@@ -12,5 +12,7 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://youtubecommentsdownloader.com/legal/privacy-policy",
   "termsOfServiceUrl": "https://youtubecommentsdownloader.com/legal/terms-of-service",
+  "supportUrl": "https://youtubecommentsdownloader.com/contact",
+  "documentationUrl": "https://youtubecommentsdownloader.com/tools/mcp/docs",
   "keywords": ["youtube", "comments", "research", "export", "mcp"]
 }

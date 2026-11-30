@@ -8,7 +8,7 @@ Use YouTube Comments Downloader from an MCP-compatible AI client. The server is 
 ## What it can do
 
 - Download comments from videos, Shorts, live streams, playlists, channels, and community posts.
-- Check and list your downloads.
+- Check, list, and cancel your downloads.
 - Get the download file in JSON, CSV, HTML, XLSX, TXT, or ZIP format.
 - Get video transcripts.
 - Get channel details.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0
+
+- Added the `cancel_youtube_download` tool.
+- `get_youtube_transcript` and `get_youtube_channel_details` also return a `pageUrl` for the saved result.
+- Every tool now advertises a documented output schema and returns matching structured content.
+- The Claude plugin manifest links the contact page for support and the MCP docs page for documentation.
+
 ## 0.4.0
 
 - Added registry manifests for the Official MCP Registry, Glama, Claude Code and Gemini CLI.

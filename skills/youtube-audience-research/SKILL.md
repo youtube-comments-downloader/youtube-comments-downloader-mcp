@@ -11,7 +11,7 @@ Use the YouTube Comments Downloader MCP tools as the data collection step for au
 
 1. Ask for a YouTube URL and the intended research question.
 2. Use `download_youtube_comments` with the narrowest matching `contentType`.
-3. Use `get_youtube_download` until the download is finished or has an error.
+3. Use `get_youtube_download` until the download is finished or has an error. If the user asks to stop it, use `cancel_youtube_download`; the comments collected so far stay available.
 4. Use `get_youtube_download_file` to return the file URL in the format the user requested.
 5. When the video's content matters too, use `get_youtube_transcript` to read what was said.
 6. Keep collection facts separate from interpretation. State when a conclusion is based on a sample or a download limit.
